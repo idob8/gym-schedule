@@ -1,0 +1,12 @@
+{
+  "name": "gym-schedule",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Publishes the Nahalal17 public Arbox class schedule as Markdown/JSON for a Claude project",
+  "scripts": {
+    "scrape": "node scrape.mjs docs"
+  },
+  "dependencies": {
+    "playwright": "^1.66.0"
+  }
+}
