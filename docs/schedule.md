@@ -1,6 +1,6 @@
 # Gym class schedules
 
-Updated: 2026-12-13 17:08 (Israel time) · Upcoming classes: 2026-12-13 – 2026-12-26
+Updated: 2026-12-13 17:09 (Israel time) · Upcoming classes: 2026-12-13 – 2026-12-26
 
 ## Nahalal17
 
